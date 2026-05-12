@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Newsletter — Teknos</title>
+    <link rel="stylesheet" href="../css/estilo.css" />
+    <script src="../js/script.js" defer></script>
+    <script src="../js/pagina03.js" defer></script>
+  </head>
+  <body>
+    <header class="masthead">
+      <div class="wrap masthead__bar">
+        <div>Issue Nº 01 · Maio 2026</div>
+        <div>Pág. 48 / 64</div>
+        <div>Seção 05 · Newsletter</div>
+      </div>
+      <a class="masthead__title" href="../index.html">Teknos</a>
+      <div class="masthead__sub">Uma revista sobre o que a tecnologia está fazendo com a gente</div>
+      <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false"><span></span> Menu</button>
+      <nav class="masthead__nav" id="nav">
+        <div class="wrap">
+          <ul>
+            <li><a href="../index.html">Início</a></li>
+            <li><a href="pagina01.html">Comparativo</a></li>
+            <li><a href="pagina02.html">Notícias</a></li>
+            <li><a href="pagina03.html" class="is-active">Newsletter</a></li>
+            <li><a href="pagina04.html">Mapas</a></li>
+            <li><a href="pagina06.html">Calculadora</a></li>
+            <li><a href="pagina07.html">Equipe</a></li>
+            <li><a href="pagina05.html">Assinar →</a></li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <main class="newsletter-page">
+      <div class="wrap newsletter-grid">
+        <aside class="newsletter-pitch">
+          <span class="kicker kicker--accent">● Seção 05 · Newsletter</span>
+          <h1 style="margin-top: 1rem;">Receba o futuro no seu <em>inbox</em>.</h1>
+          <p class="lead-serif">
+            Análises profundas, notícias selecionadas a dedo e tendências de
+            tecnologia direto na sua caixa de entrada. Sem spam. Sem fluff. Só
+            o que importa.
+          </p>
+
+          <ul class="newsletter-perks">
+            <li>Curadoria semanal de notícias técnicas.</li>
+            <li>Análises exclusivas para assinantes.</li>
+            <li>Acesso antecipado a comparativos.</li>
+            <li>Cancele quando quiser, em um clique.</li>
+          </ul>
+
+          <div class="social-proof">
+            Junte-se a <strong>+12.847 leitores</strong>
+          </div>
+        </aside>
+
+        <section>
+          <form id="newsletterForm" class="newsletter-form" novalidate>
+            <div class="field">
+              <label for="nome">Como devemos te chamar?</label>
+              <input type="text" id="nome" name="nome" placeholder="Nome completo" autocomplete="name" />
+            </div>
+
+            <div class="field">
+              <label for="email">Seu melhor e-mail</label>
+              <input type="email" id="email" name="email" placeholder="voce@email.com" autocomplete="email" />
+            </div>
+
+            <fieldset class="field field--group">
+              <legend>Com que frequência?</legend>
+              <label class="radio"><input type="radio" name="frequencia" value="diaria" /><span class="radio__mark"></span><span>Diária · resumo todas as manhãs</span></label>
+              <label class="radio"><input type="radio" name="frequencia" value="semanal" checked /><span class="radio__mark"></span><span>Semanal · toda quinta</span></label>
+              <label class="radio"><input type="radio" name="frequencia" value="mensal" /><span class="radio__mark"></span><span>Mensal · primeira segunda do mês</span></label>
+            </fieldset>
+
+            <fieldset class="field field--group interesses-group">
+              <legend>Sobre o que quer ler?</legend>
+              <label class="check"><input type="checkbox" name="interesses" value="ia" /><span class="check__mark"></span><span>Inteligência Artificial</span></label>
+              <label class="check"><input type="checkbox" name="interesses" value="hardware" /><span class="check__mark"></span><span>Hardware &amp; Chips</span></label>
+              <label class="check"><input type="checkbox" name="interesses" value="startups" /><span class="check__mark"></span><span>Startups &amp; Negócios</span></label>
+              <label class="check"><input type="checkbox" name="interesses" value="tutoriais" /><span class="check__mark"></span><span>Tutoriais &amp; Código</span></label>
+              <label class="check"><input type="checkbox" name="interesses" value="tendencias" /><span class="check__mark"></span><span>Tendências de mercado</span></label>
+            </fieldset>
+
+            <label class="check" style="margin-top: 0.5rem;">
+              <input type="checkbox" id="termos" name="termos" />
+              <span class="check__mark"></span>
+              <span style="font-size: 0.86rem; color: var(--ink-2);">Concordo em receber e-mails da Teknos e aceito a <a href="#" style="text-decoration: underline; color: var(--accent);">política de privacidade</a>.</span>
+            </label>
+
+            <button type="submit" class="btn btn--accent" style="justify-content: center; padding: 1.1rem; margin-top: 0.5rem;">
+              Inscrever-se gratuitamente
+            </button>
+          </form>
+
+          <div id="successState" class="success-state" style="display:none;">
+            <span class="kicker kicker--accent">● Confirmado</span>
+            <h2 style="margin-top: 1rem;">Inscrição confirmada.</h2>
+            <p>
+              Enviamos um e-mail de boas-vindas para
+              <strong id="successEmail">voce@email.com</strong>. Confira sua caixa de entrada.
+            </p>
+            <a href="../index.html" class="btn btn--solid">Voltar ao início</a>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="colophon">
+      <div class="wrap">
+        <div class="colophon__grid">
+          <div><div class="colophon__title">Teknos.</div><p style="margin-top: 1rem; max-width: 28ch; color: var(--ink-2);">Uma publicação independente sobre tecnologia, IA e os dispositivos que reorganizam a vida cotidiana.</p></div>
+          <div class="colophon__col"><h4>Edição</h4><ul><li><a href="pagina02.html">Notícias</a></li><li><a href="pagina01.html">Comparativos</a></li><li><a href="pagina04.html">Mapas</a></li><li><a href="pagina06.html">Calculadora</a></li></ul></div>
+          <div class="colophon__col"><h4>Conta</h4><ul><li><a href="pagina03.html">Newsletter</a></li><li><a href="pagina05.html">Assinar Premium</a></li><li><a href="pagina07.html">Equipe</a></li></ul></div>
+          <div class="colophon__col"><h4>Colofão</h4><ul style="font-family: var(--f-mono); font-size: 0.8rem;"><li>Fraunces / display</li><li>Geist / corpo</li><li>Geist Mono / kickers</li></ul></div>
+        </div>
+        <div class="colophon__base"><span>© 2026 Teknos · Issue Nº 01</span><span>FUMEC — Introdução à Programação Web</span><span>Belo Horizonte / Brasil</span></div>
+      </div>
+    </footer>
+  </body>
+</html>

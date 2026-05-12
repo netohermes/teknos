@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Notícias — Teknos</title>
+    <link rel="stylesheet" href="../css/estilo.css" />
+    <script src="../js/script.js" defer></script>
+    <script src="../js/pagina02.js" defer></script>
+  </head>
+  <body>
+    <header class="masthead">
+      <div class="wrap masthead__bar">
+        <div>Issue Nº 01 · Maio 2026</div>
+        <div>Pág. 12 / 64</div>
+        <div>Seção 02 · Notícias</div>
+      </div>
+      <a class="masthead__title" href="../index.html">Teknos</a>
+      <div class="masthead__sub">Uma revista sobre o que a tecnologia está fazendo com a gente</div>
+      <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false"><span></span> Menu</button>
+      <nav class="masthead__nav" id="nav">
+        <div class="wrap">
+          <ul>
+            <li><a href="../index.html">Início</a></li>
+            <li><a href="pagina01.html">Comparativo</a></li>
+            <li><a href="pagina02.html" class="is-active">Notícias</a></li>
+            <li><a href="pagina03.html">Newsletter</a></li>
+            <li><a href="pagina04.html">Mapas</a></li>
+            <li><a href="pagina06.html">Calculadora</a></li>
+            <li><a href="pagina07.html">Equipe</a></li>
+            <li><a href="pagina05.html">Assinar →</a></li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <main class="news-page">
+      <section class="page-head">
+        <div class="wrap">
+          <div class="page-head__top">
+            <span>● Seção 02 · Notícias da semana</span>
+            <span>Atualizado em tempo real</span>
+          </div>
+          <h1>O que está<br /><em>acontecendo</em>.</h1>
+          <p class="lead-serif">Doze histórias selecionadas a dedo. Filtre por categoria ou busque por palavra-chave.</p>
+        </div>
+      </section>
+
+      <section class="news-filters">
+        <div class="wrap">
+          <div class="news-filters__search">
+            <span class="news-filters__search-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.35-4.35"/></svg>
+            </span>
+            <input type="text" id="searchInput" placeholder="Procure uma palavra-chave…" autocomplete="off" />
+          </div>
+          <div class="news-filters__chips">
+            <button type="button" class="chip is-active" data-category="todas">Todas</button>
+            <button type="button" class="chip" data-category="ia">IA</button>
+            <button type="button" class="chip" data-category="dispositivos">Dispositivos</button>
+            <button type="button" class="chip" data-category="hardware">Hardware</button>
+            <button type="button" class="chip" data-category="software">Software</button>
+            <button type="button" class="chip" data-category="startups">Startups</button>
+          </div>
+          <p class="news-count" id="resultsCount">Mostrando 12 de 12 histórias</p>
+        </div>
+      </section>
+
+      <section style="padding-top: var(--space-4);">
+        <div class="wrap">
+          <div class="stories-grid" id="newsGrid">
+            <article class="story" data-category="ia"><span class="story__num">01</span><span class="story__cat">Inteligência Artificial</span><h3 class="story__title">Grok 4 supera benchmarks e acende debate sobre AGI</h3><p class="story__deck">A nova versão do modelo da xAI demonstra capacidades impressionantes em raciocínio matemático e tarefas multi-step.</p><div class="story__foot"><span>7 min</span><span>2h atrás</span></div></article>
+            <article class="story" data-category="hardware"><span class="story__num">02</span><span class="story__cat">Hardware</span><h3 class="story__title">NVIDIA lança nova GPU Blackwell Ultra para treinamento de IA</h3><p class="story__deck">A nova arquitetura promete dobrar a performance em workloads de machine learning com 30% menos energia.</p><div class="story__foot"><span>9 min</span><span>5h atrás</span></div></article>
+            <article class="story" data-category="ia"><span class="story__num">03</span><span class="story__cat">Inteligência Artificial</span><h3 class="story__title">Agentes autônomos: o próximo grande salto da IA</h3><p class="story__deck">Como sistemas multi-agente estão redesenhando workflows em empresas Fortune 500.</p><div class="story__foot"><span>12 min</span><span>Ontem</span></div></article>
+            <article class="story" data-category="dispositivos"><span class="story__num">04</span><span class="story__cat">Dispositivos</span><h3 class="story__title">iPhone 17 Pro: vazamentos revelam câmera periscópica</h3><p class="story__deck">Análise dos primeiros mockups e especificações que devem chegar em setembro.</p><div class="story__foot"><span>6 min</span><span>Ontem</span></div></article>
+            <article class="story" data-category="software"><span class="story__num">05</span><span class="story__cat">Software</span><h3 class="story__title">Linux Kernel 6.12 traz suporte real-time para todas as arquiteturas</h3><p class="story__deck">Após anos de desenvolvimento, o PREEMPT_RT finalmente foi integrado ao mainline.</p><div class="story__foot"><span>8 min</span><span>2 dias</span></div></article>
+            <article class="story" data-category="startups"><span class="story__num">06</span><span class="story__cat">Startups</span><h3 class="story__title">Brasileira de IA capta US$ 50M em rodada Série B</h3><p class="story__deck">Startup focada em agentes para healthcare atrai investidores internacionais.</p><div class="story__foot"><span>5 min</span><span>2 dias</span></div></article>
+            <article class="story" data-category="ia"><span class="story__num">07</span><span class="story__cat">Inteligência Artificial</span><h3 class="story__title">Claude e GPT-4 falham em teste de raciocínio espacial</h3><p class="story__deck">Pesquisadores do MIT publicam estudo questionando limites dos LLMs atuais.</p><div class="story__foot"><span>11 min</span><span>3 dias</span></div></article>
+            <article class="story" data-category="hardware"><span class="story__num">08</span><span class="story__cat">Hardware</span><h3 class="story__title">AMD anuncia chip dedicado a inferência de IA local</h3><p class="story__deck">Novo processador promete rodar Llama 70B em laptops sem GPU dedicada.</p><div class="story__foot"><span>7 min</span><span>3 dias</span></div></article>
+            <article class="story" data-category="dispositivos"><span class="story__num">09</span><span class="story__cat">Dispositivos</span><h3 class="story__title">Meta Quest 4 chega com pancake lenses e eye-tracking</h3><p class="story__deck">Headset de nova geração custará US$ 599 e mira o mercado mainstream.</p><div class="story__foot"><span>9 min</span><span>4 dias</span></div></article>
+            <article class="story" data-category="software"><span class="story__num">10</span><span class="story__cat">Software</span><h3 class="story__title">Cursor 1.0: editor de código com IA atinge 1 milhão de devs</h3><p class="story__deck">Fork do VS Code que integra Claude e GPT-4 nativamente bate marca histórica.</p><div class="story__foot"><span>6 min</span><span>5 dias</span></div></article>
+            <article class="story" data-category="startups"><span class="story__num">11</span><span class="story__cat">Startups</span><h3 class="story__title">Anthropic vale US$ 60B após nova rodada</h3><p class="story__deck">Investimento liderado pelo Google reforça posicionamento contra a OpenAI.</p><div class="story__foot"><span>8 min</span><span>6 dias</span></div></article>
+            <article class="story" data-category="ia"><span class="story__num">12</span><span class="story__cat">Inteligência Artificial</span><h3 class="story__title">Open-source vs proprietário: Llama 4 muda o jogo?</h3><p class="story__deck">Análise técnica comparando os melhores modelos abertos com GPT-4o e Claude Opus.</p><div class="story__foot"><span>14 min</span><span>1 semana</span></div></article>
+          </div>
+
+          <div class="news-empty" id="emptyState" style="display:none">
+            <h3>Nenhuma história encontrada.</h3>
+            <p>Tente outra palavra-chave ou mude a categoria.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="colophon">
+      <div class="wrap">
+        <div class="colophon__grid">
+          <div><div class="colophon__title">Teknos.</div><p style="margin-top: 1rem; max-width: 28ch; color: var(--ink-2);">Uma publicação independente sobre tecnologia, IA e os dispositivos que reorganizam a vida cotidiana.</p></div>
+          <div class="colophon__col"><h4>Edição</h4><ul><li><a href="pagina02.html">Notícias</a></li><li><a href="pagina01.html">Comparativos</a></li><li><a href="pagina04.html">Mapas</a></li><li><a href="pagina06.html">Calculadora</a></li></ul></div>
+          <div class="colophon__col"><h4>Conta</h4><ul><li><a href="pagina03.html">Newsletter</a></li><li><a href="pagina05.html">Assinar Premium</a></li><li><a href="pagina07.html">Equipe</a></li></ul></div>
+          <div class="colophon__col"><h4>Colofão</h4><ul style="font-family: var(--f-mono); font-size: 0.8rem;"><li>Fraunces / display</li><li>Geist / corpo</li><li>Geist Mono / kickers</li></ul></div>
+        </div>
+        <div class="colophon__base"><span>© 2026 Teknos · Issue Nº 01</span><span>FUMEC — Introdução à Programação Web</span><span>Belo Horizonte / Brasil</span></div>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,45 @@
+(01) NOME DO PROJETO: Teknos
+
+(02) LINK DA PUBLICAÇÃO DO PROJETO: (será preenchido após publicação no GitHub Pages ou Netlify)
+
+(03) PARTICIPANTES E PAPÉIS:
+
+Israel Caputo - Tech Lead / Desenvolvedor Full-Stack
+Arthur Peterson - Desenvolvedor Front-End
+Gabriel Lima - Designer Gráfico / UI Designer
+Hermes Silva - Redator de Conteúdo / Copywriter
+
+(04) OBJETIVO PRINCIPAL DO PROJETO:
+
+Desenvolver uma revista digital moderna e profissional dedicada à cobertura de Tecnologia e Inteligência Artificial. O projeto visa informar, analisar e contextualizar as principais novidades, lançamentos, tendências e impactos da IA na sociedade contemporânea, oferecendo ao leitor brasileiro um veículo curado, com linguagem acessível e profundidade técnica.
+
+(05) DESCRIÇÃO RESUMIDA DO PROJETO:
+
+A Teknos é uma revista digital concebida como projeto acadêmico final da disciplina de Introdução à Programação Web da FUMEC, mas estruturada com padrões de qualidade próximos aos de produtos comerciais reais. O site agrega conteúdo editorial sobre Inteligência Artificial, hardware, software, dispositivos eletrônicos e o ecossistema de startups tecnológicas. A proposta editorial prioriza curadoria humana sobre algoritmos, traduzindo notícias técnicas internacionais para o contexto e a realidade do leitor brasileiro. As páginas combinam matérias jornalísticas, análises comparativas em tempo real, ferramentas interativas e materiais visuais que facilitam a compreensão de temas complexos. A identidade visual adota uma estética dark mode minimalista, inspirada em referências como Vercel, Linear e The Verge, com tipografia hierárquica usando as fontes Inter e Space Grotesk.
+
+Tecnicamente, o site foi construído inteiramente com HTML5, CSS3 e JavaScript puro (vanilla), sem dependência de frameworks ou bibliotecas externas, o que demonstra domínio dos fundamentos da plataforma web. A arquitetura inclui sete páginas internas além da home: tabelas comparativas com dados de modelos de IA e cotações de big techs, grid de notícias com filtros dinâmicos por categoria e busca em tempo real, formulário de inscrição em newsletter com validação JavaScript completa, mapas interativos clicáveis para exploração do ecossistema tecnológico, landing page de assinatura com planos e FAQ accordion, calculadora interativa de custos de uso de APIs de IA com conversão BRL e gráfico comparativo, e página de apresentação da equipe. Toda a interface é responsiva, com adaptações específicas para mobile, tablet e desktop, e a navegação inclui menu hamburguer animado para telas pequenas, garantindo consistência da experiência em qualquer dispositivo.
+
+(06) FINALIDADE: Não. O projeto foi concebido como trabalho acadêmico com foco em portfólio profissional dos integrantes do grupo, não atendendo a um grupo social ou familiar específico. O público-alvo é genérico — entusiastas de tecnologia, profissionais da área de TI, estudantes de computação e leitores interessados em acompanhar o avanço da inteligência artificial e do mercado de tecnologia.
+
+(07) TECNOLOGIAS UTILIZADAS:
+
+HTML5 (semântico, com tags article, section, nav, footer)
+CSS3 (Grid, Flexbox, Custom Properties, animations, media queries)
+JavaScript (Vanilla, sem frameworks)
+Google Fonts (Inter e Space Grotesk)
+SVG inline para ícones e ilustrações
+
+(08) ESTRUTURA DO PROJETO:
+
+index.html (página principal)
+css/estilo.css (folha de estilos global)
+js/script.js (interações globais)
+document/leiame.txt (este arquivo)
+images/ (recursos visuais)
+pages/pagina01.html (Comparativo de IAs e Big Techs)
+pages/pagina02.html (Notícias com filtros)
+pages/pagina03.html (Newsletter)
+pages/pagina04.html (Mapas interativos)
+pages/pagina05.html (Landing de assinatura)
+pages/pagina06.html (Calculadora de custo de IA)
+pages/pagina07.html (Equipe)
